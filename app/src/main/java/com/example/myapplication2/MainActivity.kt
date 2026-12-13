@@ -99,6 +99,10 @@ class MainActivity : AppCompatActivity() {
             startActivity(intent)
         }
 
+        findViewById<Button>(R.id.btn_assistant).setOnClickListener {
+            startActivity(Intent(this, AgentActivity::class.java))
+        }
+
         // Search Filter Listener
         etSearch.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}

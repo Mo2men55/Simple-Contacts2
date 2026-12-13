@@ -120,6 +120,19 @@
         </FrameLayout>
     </androidx.cardview.widget.CardView>
 
+    <!-- Assistant Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_assistant"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Assistant"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginTop="12dp"
+        app:cornerRadius="28dp"
+        app:backgroundTint="#00695C"
+        android:textColor="#FFFFFF" />
+
     <!-- Action Button -->
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btn_add_contact"
