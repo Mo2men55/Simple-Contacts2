@@ -12,6 +12,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
 import com.example.myapplication2.data.Contact
 import com.example.myapplication2.data.ContactDatabase
+import com.example.myapplication2.data.ContactValidator
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -101,12 +102,11 @@ class ContactEditActivity : AppCompatActivity() {
         val email = etEmail.text.toString().trim()
         val isFavorite = cbFavorite.isChecked
 
-        if (name.isEmpty()) {
+        if (ContactValidator.nameError(name)) {
             etName.error = getString(R.string.error_name)
             return
         }
-
-        if (phone.isEmpty()) {
+        if (ContactValidator.phoneError(phone)) {
             etPhone.error = getString(R.string.error_phone)
             return
         }
