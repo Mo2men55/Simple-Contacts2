@@ -12,6 +12,11 @@ import androidx.test.espresso.matcher.ViewMatchers.withId
 import androidx.test.espresso.matcher.ViewMatchers.withText
 import androidx.test.ext.junit.rules.ActivityScenarioRule
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
+import com.example.myapplication2.data.ContactDatabase
+import kotlinx.coroutines.runBlocking
+import org.junit.After
+import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -21,6 +26,24 @@ class ContactFlowTest {
 
     @get:Rule
     val rule = ActivityScenarioRule(MainActivity::class.java)
+
+    @Before
+    fun setUp() {
+        clearDatabase()
+    }
+
+    @After
+    fun tearDown() {
+        clearDatabase()
+    }
+
+    private fun clearDatabase() {
+        val context = InstrumentationRegistry.getInstrumentation().targetContext
+        val db = ContactDatabase.getInstance(context)
+        runBlocking {
+            db.clearAllTables()
+        }
+    }
 
     @Test
     fun addContactAppearsOnTheList() {
