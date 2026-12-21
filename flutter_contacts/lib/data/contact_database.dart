@@ -1,11 +1,19 @@
+import 'dart:io' show Platform;
 import 'package:path/path.dart' as p;
-import 'package:sqflite/sqflite.dart';
+import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 class ContactDatabase {
   static Database? _db;
 
   static Future<Database> instance() async {
     if (_db != null) return _db!;
+
+    try {
+      if (Platform.isWindows || Platform.isLinux || Platform.isMacOS) {
+        sqfliteFfiInit();
+        databaseFactory = databaseFactoryFfi;
+      }
+    } catch (_) {}
 
     final dir = await getDatabasesPath();
 

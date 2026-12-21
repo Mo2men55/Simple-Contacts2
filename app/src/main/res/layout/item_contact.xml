@@ -13,7 +13,7 @@
         android:id="@+id/tv_initials"
         android:layout_width="48dp"
         android:layout_height="48dp"
-        android:background="#1976D2"
+        android:background="@color/primary"
         android:textColor="#FFFFFF"
         android:textStyle="bold"
         android:textSize="18sp"
@@ -34,14 +34,14 @@
             android:layout_height="wrap_content"
             android:textSize="16sp"
             android:textStyle="bold"
-            android:textColor="#212121" />
+            android:textColor="@color/text_primary" />
 
         <TextView
             android:id="@+id/tv_contact_phone"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:textSize="14sp"
-            android:textColor="#757575"
+            android:textColor="@color/text_secondary"
             android:layout_marginTop="2dp" />
     </LinearLayout>
 
@@ -52,7 +52,7 @@
         android:layout_height="wrap_content"
         android:text="★"
         android:textSize="22sp"
-        android:textColor="#FFB300"
+        android:textColor="#D97706"
         android:visibility="gone" />
 
 </LinearLayout>

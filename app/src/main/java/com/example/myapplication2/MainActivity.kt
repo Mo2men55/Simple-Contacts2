@@ -61,12 +61,8 @@ class MainActivity : AppCompatActivity() {
         tvEmpty = findViewById(R.id.tv_empty)
         btnAddContact = findViewById(R.id.btn_add_contact)
 
-        // Display Student Header Info
-        val savedStudentInfo = sharedPreferences.getString(
-            KEY_STUDENT_INFO,
-            getString(R.string.student_info_header)
-        )
-        tvStudentInfo.text = savedStudentInfo
+        // Display App Title Header
+        tvStudentInfo.text = getString(R.string.app_name)
 
         // Restore saved instance state across screen rotation
         if (savedInstanceState != null) {

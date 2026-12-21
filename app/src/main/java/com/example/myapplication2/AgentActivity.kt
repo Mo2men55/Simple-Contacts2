@@ -29,6 +29,7 @@ class AgentActivity : AppCompatActivity() {
         val list = findViewById<ListView>(R.id.lv_chat)
         val input = findViewById<EditText>(R.id.et_message)
         val send = findViewById<Button>(R.id.btn_send)
+        findViewById<android.view.View>(R.id.btn_back)?.setOnClickListener { finish() }
         adapter = ArrayAdapter(this, android.R.layout.simple_list_item_1, lines)
         list.adapter = adapter
 

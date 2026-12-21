@@ -4,7 +4,8 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:fillViewport="true"
-    android:background="#F4F6F9">
+    android:fitsSystemWindows="true"
+    android:background="@color/background">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -17,7 +18,7 @@
             android:layout_height="wrap_content"
             app:cardCornerRadius="16dp"
             app:cardElevation="3dp"
-            app:cardBackgroundColor="#FFFFFF"
+            app:cardBackgroundColor="@color/surface"
             android:layout_marginBottom="24dp">
 
             <LinearLayout
@@ -33,7 +34,7 @@
                     android:text="@string/new_contact"
                     android:textSize="22sp"
                     android:textStyle="bold"
-                    android:textColor="#1565C0"
+                    android:textColor="@color/primary"
                     android:layout_marginBottom="20dp" />
 
                 <!-- Name Input -->
@@ -43,7 +44,7 @@
                     android:text="@string/name"
                     android:textSize="13sp"
                     android:textStyle="bold"
-                    android:textColor="#546E7A"
+                    android:textColor="@color/text_secondary"
                     android:layout_marginBottom="6dp" />
 
                 <EditText
@@ -51,6 +52,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="@string/name"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_hint"
                     android:inputType="textPersonName"
                     android:padding="14dp"
                     android:background="@android:drawable/editbox_background"
@@ -65,7 +68,7 @@
                     android:text="@string/phone"
                     android:textSize="13sp"
                     android:textStyle="bold"
-                    android:textColor="#546E7A"
+                    android:textColor="@color/text_secondary"
                     android:layout_marginBottom="6dp" />
 
                 <EditText
@@ -73,6 +76,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="@string/phone"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_hint"
                     android:inputType="phone"
                     android:padding="14dp"
                     android:background="@android:drawable/editbox_background"
@@ -87,7 +92,7 @@
                     android:text="@string/email_optional"
                     android:textSize="13sp"
                     android:textStyle="bold"
-                    android:textColor="#546E7A"
+                    android:textColor="@color/text_secondary"
                     android:layout_marginBottom="6dp" />
 
                 <EditText
@@ -95,6 +100,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="@string/email"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_hint"
                     android:inputType="textEmailAddress"
                     android:padding="14dp"
                     android:background="@android:drawable/editbox_background"
@@ -109,7 +116,7 @@
                     android:layout_height="wrap_content"
                     android:text="@string/add_favorite"
                     android:textSize="15sp"
-                    android:textColor="#37474F"
+                    android:textColor="@color/text_primary"
                     android:layout_marginTop="4dp" />
 
             </LinearLayout>
@@ -128,7 +135,7 @@
                 android:layout_weight="1"
                 android:text="@string/cancel"
                 android:textStyle="bold"
-                app:backgroundTint="#78909C"
+                app:backgroundTint="@color/text_secondary"
                 android:textColor="#FFFFFF"
                 app:cornerRadius="12dp"
                 android:layout_marginEnd="6dp" />
@@ -140,7 +147,7 @@
                 android:layout_weight="1"
                 android:text="@string/save"
                 android:textStyle="bold"
-                app:backgroundTint="#1565C0"
+                app:backgroundTint="@color/primary"
                 android:textColor="#FFFFFF"
                 app:cornerRadius="12dp"
                 android:layout_marginStart="6dp" />
