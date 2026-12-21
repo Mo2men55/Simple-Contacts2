@@ -24,7 +24,7 @@ A feature-rich Android Contacts Management application built with **Kotlin**, **
 - **System Share Sheet:** Share contact details across other apps via `Intent.ACTION_SEND`.
 
 ###  AI Gemini Assistant Agent (Autonomous Tool Calling)
-- Powered by **Gemini 2.5 Flash** with autonomous **Function Calling**.
+- Powered by **Gemini 3.5 Flash Lite** with autonomous **Function Calling**.
 - Interacts via natural language chat interface (`AgentActivity`).
 - Equipped with 5 tools executing direct operations on Room Database:
   1. `search_contacts`: Search contacts by name or phone fragment.

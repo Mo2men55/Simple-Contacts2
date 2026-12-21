@@ -119,7 +119,7 @@ class GeminiClient(
 
     private companion object {
         const val ENDPOINT =
-            "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
+            "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
         const val MAX_ROUNDS = 5
         const val SYSTEM_PROMPT =
             "You control a phone contacts app. Use the tools to search, add, update, delete, or favorite. " +
